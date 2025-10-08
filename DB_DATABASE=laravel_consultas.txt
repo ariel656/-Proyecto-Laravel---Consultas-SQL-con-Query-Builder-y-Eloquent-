@@ -1,0 +1,3 @@
+DB_DATABASE=laravel_consultas
+DB_USERNAME=root
+DB_PASSWORD=
